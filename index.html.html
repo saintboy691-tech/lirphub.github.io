@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lirp Hub</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial;
+    background: #0a0a0a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+  }
+
+  .box {
+    background: #111;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px #00ffcc55;
+  }
+
+  h1 {
+    margin-bottom: 20px;
+  }
+
+  button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    background: #00ffcc;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #00ccaa;
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  a {
+    color: #00ffcc;
+    font-size: 18px;
+    text-decoration: none;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h1>Get Lirp Hub</h1>
+  <button onclick="showLink()">Get Lirp Hub</button>
+
+  <div id="discordSection" class="hidden">
+    <p style="margin-top:20px;">Join Discord to access:</p>
+    <a href="https://discord.gg/y6KuPKRM" target="_blank">
+      https://discord.gg/y6KuPKRM
+    </a>
+  </div>
+</div>
+
+<script>
+function showLink() {
+  document.getElementById("discordSection").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
